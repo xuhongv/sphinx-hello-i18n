@@ -1,0 +1,4 @@
+# 构建依赖
+sphinx
+sphinx-rtd-theme
+sphinx-intl
